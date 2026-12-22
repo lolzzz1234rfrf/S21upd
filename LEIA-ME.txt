@@ -1,0 +1,17 @@
+S21 Cam - câmera simples só para o Galaxy S21 FE
+
+COMO GERAR O APK (pelo celular, sem PC):
+1. Crie um repositório no GitHub e envie todos estes arquivos (mantendo as pastas, inclusive .github).
+2. Aba "Actions" > "Build APK" > "Run workflow".
+3. Quando terminar, baixe o artefato "S21Cam-apk" (zip com o .apk) e instale.
+
+COMO GERAR NO PC: abra a pasta no Android Studio e use Build > Build APK(s).
+
+O app só abre em aparelhos Samsung com modelo SM-G990* (S21 FE).
+Fotos e vídeos vão para DCIM/S21Cam.
+
+USO:
+- Ícone de círculos (topo): liga/desliga a foto animada (riscado = desligado).
+- Ícone de pontos (topo): abre a faixa de filtros.
+- 0.5 / 1x / 2x / 3x ou pinça na tela: zoom.
+- FOTO / VÍDEO: troca o modo. No vídeo o filtro não é aplicado.
